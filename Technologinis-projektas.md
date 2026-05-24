@@ -46,3 +46,5 @@ UI Manager:
 * Dialogo langai
 * Pasirinkimų mygtukai
 * Meniu ir nustatymų ekranai
+
+## Naudotojo dokumentacija
