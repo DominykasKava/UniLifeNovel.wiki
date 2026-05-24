@@ -6,7 +6,7 @@ UniLife Novel
 * Miglė Pazniokaitė
 * Mykolas Labunskas
 
-**Techninė užduotis**> 
+**Techninė užduotis**  
 Sukurti vizualinės novelės žaidimą kuris leidžia žaidėjui interaktyviai paveikti žaidimo istorijos eigą savo pasirinkimais.
 
 Pagrindinės žaidimo funkcijos:
