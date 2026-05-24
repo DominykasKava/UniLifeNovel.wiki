@@ -1,4 +1,4 @@
-UniLife Novel
+# **UniLife Novel**
 
 **Komandos nariai**
 * Dominykas Kavaliauskas
@@ -6,8 +6,8 @@ UniLife Novel
 * Miglė Pazniokaitė
 * Mykolas Labunskas
 
-**Techninė užduotis**  
-Sukurti vizualinės novelės tipo žaidimą kuris leidžia žaidėjui interaktyviai paveikti žaidimo istorijos eigą savo pasirinkimais. Žaidimas yra paremtas dialogų sistema, kuri leidžia atvaizduoti istoriją iš išorinių failų, kartu pateikiant ir su juo susijančius veikėjų vardus bei portretus.
+## **Techninė užduotis**  
+Sukurti vizualinės novelės tipo žaidimą, kuriame žaidėjas gali skaityti dialogus tarp veikėjų ir pats daryti įtaką istorijos eigai pagal tam tikrus pasirinkimus, kurie atveria skirtingas istorijos šakas ir pakeisti žaidimo pabaigą.
 
 Pagrindinės žaidimo funkcijos:
 * Dialogų rodymas 
@@ -23,7 +23,7 @@ Naudojami įrankiai:
 * Visual studio
 * GitHub Desktop
 
-**Sistemos architektūra**  
+### **Sistemos architektūra**  
 Žaidimas yra suskirstytas į atskiras sistemas, kurios yra atsakingos už skirtingas funkcijas.  
 
 Dialogue Manager:
