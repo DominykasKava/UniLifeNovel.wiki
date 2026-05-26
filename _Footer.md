@@ -1,39 +1,169 @@
 # UniLife Visual Novel – Wiki
 
-Welcome to the UniLife project documentation.
+## 01 – Dialogo paleidimas
 
-This wiki describes the main systems implemented in the Unity project.
+Aprašymas: Patikrinti ar dialogas startuoja nuo pirmo node.
 
----
+Preconditions:
 
-## 📦 Systems Overview
+* Scene paleista
+* DialogueManager aktyvus
 
-- Dialogue System
-- Choices & Branching System
-- Save / Load System
-- Main Menu System
-- Backlog System
-- Background System
-- Character & Portrait System
-- UI System
+Žingsniai:
 
----
+1. Paleisti žaidimą Unity Editor
+2. Paspausti „Play“
+3. Laukti kol DialogueManager startuoja
+4. Stebėti UI
 
-## 🎮 How the game works
+Tikėtinas rezultatas:
 
-The game is a visual novel where:
+Pirmas dialogo tekstas rodomas ekrane
 
-- Dialogue is controlled by `DialogueManager.cs`
-- Player choices are handled by `Choices.cs` and `ChoiceUIManager.cs`
-- Progress is saved via `SaveSystem.cs`
-- UI is controlled by `DialogueUIController.cs` and menu managers
+Gautas rezultatas:
 
----
+Veikia
 
-## 📁 Core Architecture
 
-- `/Scripts/Dialogue/`
-- `/Scripts/Save/`
-- `/Scripts/Main Menu/`
-- `/Scripts/character/`
-- `/Scripts/Background/`
+
+## 02 – Next dialogo eilutė
+
+Aprašymas: Tikrinti ar Next funkcija veikia.
+
+Preconditions:
+
+* Dialogas aktyvus
+
+Žingsniai:
+
+1. Paleisti dialogą
+2. Spausti SPACE arba Next mygtuką
+3. Kartoti 3 kartus
+
+Tikėtinas rezultatas:
+
+Tekstas keičiasi į kitą node
+
+Gautas rezultatas:
+Veikia
+
+
+
+## 03 – Choice pasirinkimas 
+
+Aprašymas: Patikrinti ar pasirinkimai keičia dialogo šaką.
+
+Preconditions:
+
+* Dialogue su choices aktyvus
+
+Žingsniai:
+
+1. Pasiekti Choice UI
+2. Paspausti Choice A
+3. Stebėti rezultatą
+4. Pakartoti su Choice B
+
+Tikėtinas rezultatas:
+
+Skirtingi dialogo keliai
+
+Gautas rezultatas:
+
+Veikia
+
+
+
+## 04 – Save sistema
+
+Aprašymas: Tikrina ar galima išsaugoti progresą.
+
+Preconditions:
+
+* Žaidimas vyksta
+
+Žingsniai:
+
+1. Spausti Save (UI arba hotkey)
+2. Išeiti iš scenos
+3. Paleisti Load
+
+Tikėtinas rezultatas:
+
+Progresas atkurtas
+
+Gautas rezultatas:
+Veikia
+
+
+## 05 – Load sistema
+
+Aprašymas: Tikrina load funkciją.
+
+Žingsniai:
+
+1. Užkrauti save slot
+2. Stebėti dialogo būseną
+
+Tikėtinas rezultatas:
+
+Grįžta į išsaugotą vietą
+
+Gautas rezultatas:
+Veikia
+
+
+
+
+## 06 – Backlog sistema
+
+Žingsniai:
+
+1. Atidaryti backlog (DialogueBacklog.cs)
+2. Peržiūrėti istoriją
+
+Tikėtinas rezultatas:
+
+Matoma dialogo istorija
+
+Gautas rezultatas:
+Veikia
+
+
+## 07 – Pause sistema
+
+Žingsniai:
+
+1. Spausti ESC
+2. Atidaryti pause menu
+3. Tęsti žaidimą
+
+Tikėtinas rezultatas:
+
+Žaidimas sustabdomas / tęsiamas
+
+Gautas rezultatas:
+Veikia
+
+
+
+## 08 – Main Menu
+
+Žingsniai:
+
+1. Paleisti žaidimą
+2. Paspausti Start / Load
+3. Grįžti į menu
+
+Tikėtinas rezultatas:
+
+Scene keičiasi
+
+Gautas rezultatas:
+Veikia
+
+
+
+
+
+
