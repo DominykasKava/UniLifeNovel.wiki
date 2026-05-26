@@ -111,41 +111,7 @@ Gautas rezultatas:
 Veikia
 
 
-
-
-## 06 – Backlog sistema
-
-Žingsniai:
-
-1. Atidaryti backlog (DialogueBacklog.cs)
-2. Peržiūrėti istoriją
-
-Tikėtinas rezultatas:
-
-Matoma dialogo istorija
-
-Gautas rezultatas:
-Veikia
-
-
-## 07 – Pause sistema
-
-Žingsniai:
-
-1. Spausti ESC
-2. Atidaryti pause menu
-3. Tęsti žaidimą
-
-Tikėtinas rezultatas:
-
-Žaidimas sustabdomas / tęsiamas
-
-Gautas rezultatas:
-Veikia
-
-
-
-## 08 – Main Menu
+## 06 – Main Menu
 
 Žingsniai:
 
