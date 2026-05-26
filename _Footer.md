@@ -1,3 +1,0 @@
-# UniLife Visual Novel – Wiki
-
-
