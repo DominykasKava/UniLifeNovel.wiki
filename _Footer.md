@@ -126,7 +126,94 @@ Scene keičiasi
 Gautas rezultatas:
 Veikia
 
+## 07 – Start mygtuko veikimas
 
+Aprašymas: Tikrina ar Start mygtukas pradeda naują žaidimą.
+
+Būtinos sąlygos:
+
+* Atidarytas Main Menu
+
+Žingsniai:
+
+1. Paspausti „Start“
+2. Stebėti scenos pasikeitimą
+
+Tikėtinas rezultatas:
+
+Pradedamas naujas žaidimas ir atidaroma pirmoji scena
+
+Gautas rezultatas:
+
+Veikia
+
+---
+
+## 08 – Load mygtuko veikimas
+
+Aprašymas: Tikrina ar Load mygtukas atidaro išsaugojimų langą.
+
+Būtinos sąlygos:
+
+* Egzistuoja bent vienas save failas
+
+Žingsniai:
+
+1. Paspausti „Load“
+2. Stebėti UI
+
+Tikėtinas rezultatas:
+
+Atidaromas save/load langas
+
+Gautas rezultatas:
+
+Veikia
+
+---
+
+## 09 – Settings mygtuko veikimas
+
+Aprašymas: Tikrina ar Settings mygtukas atidaro nustatymų langą.
+
+Būtinos sąlygos:
+
+* Atidarytas Main Menu
+
+Žingsniai:
+
+1. Paspausti „Settings“
+2. Stebėti UI
+
+Tikėtinas rezultatas:
+
+Atidaromas nustatymų langas
+
+Gautas rezultatas:
+
+Veikia
+
+---
+
+## 10 – Quit mygtuko veikimas
+
+Aprašymas: Tikrina ar Quit mygtukas uždaro žaidimą.
+
+Būtinos sąlygos:
+
+* Atidarytas Main Menu
+
+Žingsniai:
+
+1. Paspausti „Quit“
+
+Tikėtinas rezultatas:
+
+Žaidimas užsidaro
+
+Gautas rezultatas:
+
+Veikia
 
 
 
