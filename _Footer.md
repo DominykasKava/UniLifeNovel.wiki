@@ -4,7 +4,7 @@
 
 Aprašymas: Patikrinti ar dialogas startuoja nuo pirmo node.
 
-Preconditions:
+Būtinos sąlygos:
 
 * Scene paleista
 * DialogueManager aktyvus
@@ -30,7 +30,7 @@ Veikia
 
 Aprašymas: Tikrinti ar Next funkcija veikia.
 
-Preconditions:
+Būtinos sąlygos:
 
 * Dialogas aktyvus
 
@@ -53,7 +53,7 @@ Veikia
 
 Aprašymas: Patikrinti ar pasirinkimai keičia dialogo šaką.
 
-Preconditions:
+Būtinos sąlygos:
 
 * Dialogue su choices aktyvus
 
@@ -78,7 +78,7 @@ Veikia
 
 Aprašymas: Tikrina ar galima išsaugoti progresą.
 
-Preconditions:
+Būtinos sąlygos:
 
 * Žaidimas vyksta
 
