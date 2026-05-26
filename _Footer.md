@@ -7,14 +7,12 @@ Aprašymas: Patikrinti ar dialogas startuoja nuo pirmo node.
 Būtinos sąlygos:
 
 * Scene paleista
-* DialogueManager aktyvus
 
 Žingsniai:
 
-1. Paleisti žaidimą Unity Editor
+1. Paleisti žaidimą
 2. Paspausti „Play“
-3. Laukti kol DialogueManager startuoja
-4. Stebėti UI
+3. Stebėti UI
 
 Tikėtinas rezultatas:
 
