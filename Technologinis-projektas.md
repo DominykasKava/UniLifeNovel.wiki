@@ -54,11 +54,12 @@ Paleidus žaidimą atsidaro pagrindinis meniu, kuriame yra:
 * Settings
 * Quit
 
-Paspaudus **"Play"** užkraunama pirma žaidimo scena ir pradedamas dialogas.
-Paspaudus **"Load"** atidaromas save slotų meniu, kuriame rodomi visi save failai ir galima grįžti prie išsaugotos žaidimo vietos.
-Paspaudus **"Settings"** atidaromas nustatymų langas, kuriame galima pakeisti teksto rašymo greitį.
-Paspaudus **"Quit"** žaidimas uždaromas.
+Paspaudus **"Play"** užkraunama pirma žaidimo scena ir pradedamas dialogas.  
+Paspaudus **"Load"** atidaromas save slotų meniu, kuriame rodomi visi save failai ir galima grįžti prie išsaugotos žaidimo vietos.  
+Paspaudus **"Settings"** atidaromas nustatymų langas, kuriame galima pakeisti teksto rašymo greitį.  
+Paspaudus **"Quit"** žaidimas uždaromas.  
 
-Žaidimo metu dialogas tęsiamas spaudžiant klaviatūros tarpą arba pelės klavišą.  
-Kai kuriuose žaidimo vietose atsiranda mygtukai su pasirinkimais, kuriuos galima pasirinkti naudojant klaviatūros rodykles + enter arba pelės klavišą.  
-Dešiniajam viršutiniam kampe yra mygtukas **"Save"**, kurį paspaudus atsidaro save failų slotai ir galima pasirinkti į kurį save slotą išsaugoti.
+### Žaidimo eiga:
+* Žaidimo metu dialogas tęsiamas spaudžiant klaviatūros tarpą arba pelės klavišą.  
+* Kai kuriuose žaidimo vietose atsiranda mygtukai su pasirinkimais, kuriuos galima pasirinkti naudojant klaviatūros rodykles + enter arba pelės klavišą.  
+* Dešiniajam viršutiniam kampe yra mygtukas **"Save"**, kurį paspaudus atsidaro save failų slotai ir galima pasirinkti į kurį save slotą išsaugoti.
