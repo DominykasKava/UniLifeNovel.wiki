@@ -49,12 +49,12 @@ UI Manager:
 
 ## Naudotojo dokumentacija
 Paleidus žaidimą atsidaro pagrindinis meniu, kuriame yra:
-* Play
+* Start
 * Load
 * Settings
 * Quit
 
-Paspaudus **"Play"** užkraunama pirma žaidimo scena ir pradedamas dialogas.  
+Paspaudus **"Start"** užkraunama pirma žaidimo scena ir pradedamas dialogas.  
 Paspaudus **"Load"** atidaromas save slotų meniu, kuriame rodomi visi save failai ir galima grįžti prie išsaugotos žaidimo vietos.  
 Paspaudus **"Settings"** atidaromas nustatymų langas, kuriame galima pakeisti teksto rašymo greitį.  
 Paspaudus **"Quit"** žaidimas uždaromas.  
